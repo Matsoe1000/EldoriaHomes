@@ -1,0 +1,15 @@
+name: EldoriaHomes
+version: '${version}'
+main: Dev.Mats.eldoriaHomes.EldoriaHomes
+api-version: '1.21'
+authors: [ Matsoe1000 ]
+commands:
+  sethome:
+    description: Zet je home
+    usage: /<command>
+  home:
+    description: teleporteer naar je home
+    usage: /<command>
+  deletehome:
+    description: verwijder je home
+    usage: /<command>
